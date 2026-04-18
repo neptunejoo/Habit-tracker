@@ -1,0 +1,8 @@
+# netlify.toml — place this file in the root of your GitHub repo
+
+[build]
+  command   = "node inject-env.js"   # runs the env-injection script before deploy
+  publish   = "dist"                 # Netlify serves files from /dist
+
+[build.environment]
+  NODE_VERSION = "18"
